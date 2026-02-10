@@ -1,0 +1,67 @@
+/* rem em = relativas */
+/* 1rem = 16px */
+/* 1em = al valor de su contenedor mas cercano */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: #0e0d0d;
+}
+
+/* estilos mobile */
+
+/* HEADER */
+
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+  color: whitesmoke;
+}
+
+/* estilos de main */
+main {
+  height: 80vh;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: repeat(3, 25%);
+  align-content: center;
+  padding: 1.1rem;
+  row-gap: 1rem;
+}
+
+main div img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+main .img-dos,
+main .img-cinco {
+  display: none;
+}
+
+footer {
+  text-align: center;
+  color: whitesmoke;
+  font-weight: bolder;
+}
+
+/* estilos para tablet  */
+@media screen and (min-width: 480px) {
+  main {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 40%);
+  }
+
+  main .img-cuatro {
+    grid-column: span 2;
+  }
+}
